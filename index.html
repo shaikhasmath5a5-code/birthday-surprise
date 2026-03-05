@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Birthday Surprise</title>
+
+<style>
+body{
+  text-align:center;
+  font-family:Arial;
+  background:#fff0f3;
+  padding-top:100px;
+  overflow:hidden;
+}
+
+h1{
+  color:#800000;
+}
+
+button{
+  padding:15px 30px;
+  font-size:20px;
+  background:maroon;
+  color:white;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+}
+
+#message{
+  display:none;
+  margin-top:30px;
+  font-size:20px;
+  color:#8B0000;
+  width:80%;
+  margin-left:auto;
+  margin-right:auto;
+  line-height:1.6;
+}
+
+.heart{
+  position:fixed;
+  bottom:-10px;
+  font-size:24px;
+  animation:float 5s linear infinite;
+}
+
+@keyframes float{
+  0%{
+    transform:translateY(0);
+    opacity:1;
+  }
+  100%{
+    transform:translateY(-800px);
+    opacity:0;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Kanna I have a small surprise for you my Love❤️🎁</h1>
+
+<button onclick="showMessage()">Click here</button>
+
+<div id="message">
+
+🎂 Happy Birthday to the most special person in my life ❤️ <br><br>
+
+From the moment you came into my life, everything started feeling more beautiful🥰.  
+Your smile😚, your funny nature😜, your energy 🤑and your caring heart make every moment special😘😘.  
+
+You are someone who brings happiness wherever you go😍.  
+Your presence makes people feel comfortable and joyful🥰🥰.  
+
+Sometimes I may act a little possessive,  
+please understand it is only because you are very important to me  
+and I have a small fear of losing someone so special.  
+
+💖💖💖💖On your birthday I wish you endless happiness, success and peace.  
+May every dream you have come true💗.  
+
+And deep in my heart❤️ I have one more wish…  
+I truly hope you will always be a part of my future  
+walking beside me through every moment of life ❤️  
+
+Happy Birthday once again 🎂❤️❤️❤️
+With lots of love and warm wishes always ❤️❤️  
+
+<br><br>
+Kanna you are always Mine Mine Mine....🤍💞
+ ❤️❤️❤️❤️ Love you kanna ❤️❤️❤️❤️ 
+
+</div>
+
+<script>
+
+function showMessage(){
+  document.getElementById("message").style.display="block";
+  createHearts();
+}
+
+function createHearts(){
+  setInterval(function(){
+    const heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(20+Math.random()*20)+"px";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+      heart.remove();
+    },5000);
+  },300);
+}
+
+</script>
+
+</body>
+</html>
